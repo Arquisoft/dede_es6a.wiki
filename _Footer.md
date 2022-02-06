@@ -1,0 +1,1 @@
+Grupo PL-ES-06-A, formado por Diego García Quirós, Óscar López González, Daniel Machado Sánchez y Juan Mera Menéndez.
