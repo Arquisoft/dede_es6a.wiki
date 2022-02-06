@@ -15,7 +15,10 @@ Domingo, 6 de febrero de 2022
   [Formalizar el aprendizaje de React](https://github.com/Arquisoft/dede_es6a/issues/6#issue-1125275292)<br>
   [Formalizar el aprendizaje de SOLID](https://github.com/Arquisoft/dede_es6a/issues/7#issue-1125275968)<br>
   [Realizar la instalación del software necesario](https://github.com/Arquisoft/dede_es6a/issues/8#issue-1125277997)<br>
-  [Estudiar la documentación inicial del proyecto]()<br>
+  []()<br>
 
 ## Breve descripción de las decisiones tomadas
-  
+   Uso de **GitKraken** -> Ventajas: Facilita la gestión del control de versiones. Contras: Curva de aprendizaje
+ 
+
+
