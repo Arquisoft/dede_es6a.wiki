@@ -13,9 +13,9 @@ Domingo, 6 de febrero de 2022
   [Estudiar la documentación inicial del proyecto](https://github.com/Arquisoft/dede_es6a/issues/4#issue-1125274040)<br>
   [Formalizar el aprendizaje del lenguaje TypeScript](https://github.com/Arquisoft/dede_es6a/issues/5#issue-1125274827)<br>
   [Formalizar el aprendizaje de React](https://github.com/Arquisoft/dede_es6a/issues/6#issue-1125275292)<br>
-  [Realizar la instalación de Git y proyectos de prueba para familiarizarse con él]()<br>
-  [Estudiar la documentación inicial del proyecto]()<br>
+  [Formalizar el aprendizaje de SOLID](https://github.com/Arquisoft/dede_es6a/issues/7#issue-1125275968)<br>
+  [Realizar la instalación del software necesario](https://github.com/Arquisoft/dede_es6a/issues/8#issue-1125277997)<br>
   [Estudiar la documentación inicial del proyecto]()<br>
 
 ## Breve descripción de las decisiones tomadas
-
+  
