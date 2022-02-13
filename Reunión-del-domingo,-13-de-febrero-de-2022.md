@@ -27,9 +27,9 @@ Domingo, 13 de febrero de 2022
 
 ## Breve descripción de las decisiones tomadas
 
-   **Temática de la tienda:**<br>
+   **Temática de la tienda:**<br> 
       - Opciones: Licorería, concesionario, tienda de ropa, tienda de patinetes...<br>
-      - Decisión final: Licorería online.<br>
+      - Decisión final: Licorería online.:tumbler_glass:<br>
       - Razones: Nos parece una implementación original además de sencilla.<br>
       - Modelo de datos:<br>
            - Licor: ID, Nombre, Marca, Precio, Categoría, Descripción<br>
