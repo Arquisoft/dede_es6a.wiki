@@ -27,7 +27,7 @@ Viernes, 18 de febrero de 2022
 * faltan diagramas de runtime view
 
   **Tareas en proceso:**<br>
-     [Inicialización en MongoDB](https://github.com/Arquisoft/dede_es6a/issues/23#issue-1144746644)
+     [Inicialización en MongoDB](https://github.com/Arquisoft/dede_es6a/issues/23#issue-1144746644)<br>
      [Comprensión de ejemplos de React](https://github.com/Arquisoft/dede_es6a/issues/22#issue-1144746596)
 
   
