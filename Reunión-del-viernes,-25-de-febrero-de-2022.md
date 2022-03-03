@@ -16,8 +16,8 @@ Viernes, 18 de febrero de 2022
   Revisión de la documentación por parte del profesorado:
 * <b>HECHO</b> Organización quitar el git dejar solo control de versiones. Control de versiones como organización no como tecnología 
 * 2.3 quitar política y poner normas
-* Business context quitar el gps (integrado en el envío) añadir BD y solid como módulos externos
-* Poner una leyenda quizás (como consejo)
+* <b>HECHO</b> Business context quitar el gps (integrado en el envío) añadir BD y solid como módulos externos
+* <b>HECHO</b> Poner una leyenda quizás (como consejo)
 * Que se vea la relación entre los tres componentes para el login
 * Reflejar también la parte de gestión de pedidos y su estado
 * Runtime hacer también una leyenda, que los componentes son interfaces, 
