@@ -29,4 +29,7 @@ Viernes, 18 de febrero de 2022
   **Tareas en proceso:**<br>
   Comienzo con el desarrollo del primer prototipo de la aplicación
 
+## Reparto de tareas
+[Crear prototipo de página de entrada](https://github.com/Arquisoft/dede_es6a/issues/40), [Crear prototipo de menú de navegación](https://github.com/Arquisoft/dede_es6a/issues/39), [Crear propuesta de logo para la tienda](https://github.com/Arquisoft/dede_es6a/issues/41) -> Óscar
+
   
