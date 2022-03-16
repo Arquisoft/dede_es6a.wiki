@@ -10,7 +10,7 @@ Viernes, 18 de febrero de 2022
 </ul>
 
 ## Decisiones tomadas
-- funcionalidad a realizar para el primer entregable:
+- Funcionalidad a realizar para el primer entregable:
       página inicial disclaimer de edad
       menu de navegacion
       mostrar catalogo de productos
